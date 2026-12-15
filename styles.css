@@ -94,6 +94,7 @@ footer{
     padding: 15px;
     margin-top: 40px;
 }
+
 /*active nav links,list & external links*/
 nav a.active{
     background-color: #3b82f6;
@@ -189,3 +190,4 @@ textareas:focus{
 .btn-reset:hover{
     background-color: #475569;
 }
+
