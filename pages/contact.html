@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact- Student Profile </title>
-    <link rel="stylesheet"href="styles.css">
+    <link rel="stylesheet"href="../css/styles.css">
 </head>
 <body>
     <!--1> header & 3-page navigation-->
     <header>
         <h1>My Official Website</h1>
         <nav>
-            <a href="index.html">Home</a>
+            <a href="../index.html">Home</a>
             <a href="education.html">Education</a>
             <a href="contact.html"class="active">Contact-</a>"
         </nav>
@@ -23,7 +23,7 @@
         <p>Please fill in the form below to send a message or inquiry.</p>
 
 
-        <form action="#" method="post">
+        <form id="contactForm" novalidate>
             <label for="fullname">Full Name:</label>
             <input type="text"id="fullname"name="fullname" placeholder="Enter Your Full Name"required>
             <label for="email">Email Address:</label>
@@ -47,9 +47,22 @@
         </form>
     </section>
 
+    <section>
+        <h2>Direct Information</h2>
+        <ul>
+            <li><strong>Location:</strong> Arau,Perlis</li>
+        </ul>
+        <ul>
+            <li><strong>Student Email :</strong> 18dit26f1004@student.ptss.edu.my</li>
+        </ul>
+    </section>
+
     <!--3.footer-->
     <footer>
         <p>&copy;2026 NUR QAISARA BALQISH . ALL RIGHT RESERVED.</p>
     </footer>
+
+    <!--link to external javascript-->
+    <script src="../js/scrip.js"></script>
 </body>
 </html>
