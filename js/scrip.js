@@ -1,6 +1,6 @@
 //1. select HTML elements from the page 
-const contactForm = document.getElementByld("contactFrom")
-const messageBox = document.getElementByld("formMessage")
+const contactForm = document.getElementById("contactFrom")
+const messageBox = document.getElementById("formMessage")
 const resetBtn = document.querySelector(".btn-reset");
 
 //2.Listen for when the user clicks "Send Message"
@@ -9,11 +9,11 @@ contactForm.addEventListener("submit",function (event){
 event.preventDefault();
 
 //Read and trim extra spaces from input values
-const fullname = document.getElementByld("fullname").value.trim();
-const email = document.getElementByld("email").value.trim()
-const purposeSelect = document.getElementByld("purpose")
+const fullname = document.getElementById("fullname").value.trim();
+const email = document.getElementById("email").value.trim()
+const purposeSelect = document.getElementById("purpose")
 const purposeText = purposeSelect.options[purposeSelect.selectedIndex].text;
-const message = document.getElementByld("message").value.trim();
+const message = document.getElementById("message").value.trim();
 
 //Clear previous message styling
 messageBox.className ="";
